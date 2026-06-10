@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>🖩 الحاسبة الذكية | كاملة بكل العمليات</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="calculator">
+  <div class="display-section">
+    <input type="text" id="calc-input" value="0" readonly>
+    <div class="result-preview" id="result-preview">⏺ جاهزة</div>
+  </div>
+
+  <div class="buttons-grid">
+    <!-- الصف الأول -->
+    <button class="btn clear" data-action="clearAll">AC</button>
+    <button class="btn clear-entry" data-action="clearEntry">CE</button>
+    <button class="btn operator" data-op="%">%</button>
+    <button class="btn operator" data-op="/">÷</button>
+
+    <!-- الصف الثاني -->
+    <button class="btn btn-number" data-num="7">7</button>
+    <button class="btn btn-number" data-num="8">8</button>
+    <button class="btn btn-number" data-num="9">9</button>
+    <button class="btn operator" data-op="*">×</button>
+
+    <!-- الصف الثالث -->
+    <button class="btn btn-number" data-num="4">4</button>
+    <button class="btn btn-number" data-num="5">5</button>
+    <button class="btn btn-number" data-num="6">6</button>
+    <button class="btn operator" data-op="-">−</button>
+
+    <!-- الصف الرابع -->
+    <button class="btn btn-number" data-num="1">1</button>
+    <button class="btn btn-number" data-num="2">2</button>
+    <button class="btn btn-number" data-num="3">3</button>
+    <button class="btn operator" data-op="+">+</button>
+
+    <!-- الصف الخامس -->
+    <button class="btn btn-number" data-num="0">0</button>
+    <button class="btn btn-number" data-num=".">.</button>
+    <button class="btn operator" data-action="negate">+/−</button>
+    <button class="btn equals" data-action="equals">=</button>
+  </div>
+  <footer>
+    ⌨️ دعم كامل للوحة المفاتيح | Enter = نتيجة | Esc = مسح الكل | Backspace = مسح حرف
+  </footer>
+</div>
+<script src="js/index.js"></script>
+</body>
+</html>
